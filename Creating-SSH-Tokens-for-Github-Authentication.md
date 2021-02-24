@@ -1,7 +1,7 @@
 As of August 2021, Github is removing the ability to perform basic authentication using a password to Git. This means that users will need to set up SSH tokens for Git authentication _for every computer they use_. In our case, this means we will need an SSH key for Bridges2 as well as any personal computer you use to work on the Twitter-R01 codebase. The steps for generating and registering SSH keys to your account for the Bridges2 environment is as follows: 
 
 1. Open the terminal for Bridges2 (both ssh from your personal terminal or access through ondemand.bridges2.psc.edu is fine)
-2. $ ssh-keygen -t ed25519 -C "you_github_email@example.com" (include the quotes)
+2. $ ssh-keygen -t ed25519 -C "your_github_email@example.com" (include the quotes)
 3. When prompted to "Enter a file in which to save the key", press Enter. 
 4. Enter a secure passphrase 
 5. Add the SSH key to the ssh-agent:
