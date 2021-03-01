@@ -6,7 +6,7 @@ As of August 2021, Github is removing the ability to perform basic authenticatio
 4. Enter a secure passphrase 
 5. Add the SSH key to the ssh-agent:
    * $ eval "$(ssh-agent)"
-   * $ ssh-add ~/.ssh/id_ed25519
+   * $ ssh-add ~/.ssh/id_rsa
 6. Add the SSH key to your Github Account 
    * Copy the SSH public key to your clipboard (you will most likely have to $cd .ssh to find the .pub file) 
    * In your Github account settings, find the tab for SSH and GPG keys
