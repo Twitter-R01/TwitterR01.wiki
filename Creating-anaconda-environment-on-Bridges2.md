@@ -12,8 +12,10 @@
 
     `$ ln -s /ocean/projects/sbe180010p/your_username/conda ~/.conda`
 
-3. Setup complete. Use the environment by activating with:
+4. Set the anaconda module to be loaded by default when logging in:
 
-    `$ module AI/anaconda3-tf2.2020.11`
+    `$ module save`
+
+3. Setup complete. Use the environment by activating with:
 
     `$ conda activate twitter_env`
