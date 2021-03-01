@@ -16,6 +16,10 @@
 
     `$ module save`
 
-3. Setup complete. Use the environment by activating with:
+5. Setup complete. Use the environment by activating with:
 
     `$ conda activate twitter_env`
+
+6. Deactivate the environment with:
+
+    `$ conda deactivate`
