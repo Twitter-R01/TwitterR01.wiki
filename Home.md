@@ -10,3 +10,13 @@ Best,
 Alycia Carey (ancarey@uark.edu)
 
 -----
+
+### Chapters:
+#### [01: Getting started with PSC Bridges](https://github.com/CRMTH/UArk/wiki/01:-Getting-started-with-PSC-Bridges)
+Supercomputing resources are provided by the Pittsburgh Supercomputing Center (PSC) "Bridges" platform. This chapter provides an overview of how to access and set up a workspace on PSC Bridges.
+
+#### [02: Running jobs on Bridges](https://github.com/CRMTH/UArk/wiki/02:-Running-jobs-on-Bridges)
+PSC Bridges uses the Simple Linux Utility for Resource Management (SLURM) resource manager. This chapter provides an overview of available resources and how to use SLURM on PSC Bridges.
+
+#### [03: Getting started with RITHM](https://github.com/CRMTH/UArk/wiki/03:-Getting-started-with-RITHM)
+Real-time Infoveillance of Twitter Health Messages (RITHM) is the primary software used to collect, format, and analyze Twitter data for this project. This chapter provides an overview of how RITHM is used on PSC Bridges.
