@@ -2,7 +2,7 @@ For the current project, we use the "Bridges" system at Pittsburgh Supercomputin
 
 ### Prior to connecting to Bridges, you need to set up an XSEDE account:
 1. Go to the [XSEDE account registration page](https://portal.xsede.org/my-xsede?p_p_id=58&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_58_struts_action=%2Flogin%2Fcreate_account) and sign up. 
-2. Once the account is set up, contact Jason Colditz or Joel Welling to be added to the Twitter R01 project. 
+2. Once the account is set up, contact Alycia Carey to be added to the Twitter R01 project. 
 3. Wait a few days for account set-up and to be added to the Bridges system.
 
 ### Log in to Bridges and set up your home folder:
