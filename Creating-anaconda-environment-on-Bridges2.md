@@ -1,12 +1,6 @@
-module load AI/anaconda3-tf2.2020.11
-
-conda create --name twitter_env --clone $AI_ENV
-
 1. In Bridges shell, load AI module and clone environment. 
 
-Note: The clone command takes an hour to complete, this is normal.
-
-    `$ module load AI/anaconda3-5.1.0_gpu`
+    `$ module load AI/anaconda3-tf2.2020.11`
 
     `$ conda create --name twitter_env --clone $AI_ENV`
 
