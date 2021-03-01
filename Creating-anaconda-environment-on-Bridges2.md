@@ -4,17 +4,16 @@
 
     `$ conda create --name twitter_env --clone $AI_ENV`
 
-2. Install ipykernel and pha-nbextensions as done for new environment (steps 3 & 4, in new user demo, above).
-3. Link conda directory to /pylon5 space so as not to run out of space. (Make sure you're in the pylon5/be5fpap group)
+2. Link conda directory to /pylon5 space so as not to run out of space. (Make sure you're in the pylon5/be5fpap group)
 
-    `$ cp -r ~/.conda /pylon5/be5fpap/your_username/conda`
+    `$ cp -r ~/.conda /ocean/projects/sbe180010p/your_username/conda`
 
     `$ rm -rf ~/.conda`
 
-    `$ ln -s /pylon5/be5fpap/your_username/conda ~/.conda`
+    `$ ln -s /ocean/projects/sbe180010p/your_username/conda ~/.conda`
 
-4. Setup complete. Use the environment by activating with:
+3. Setup complete. Use the environment by activating with:
 
-    `$ module load AI/anaconda3-5.1.0_gpu`
+    `$ module AI/anaconda3-tf2.2020.11`
 
-    `$ source activate twitter_env`
+    `$ conda activate twitter_env`
