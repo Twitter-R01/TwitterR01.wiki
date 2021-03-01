@@ -20,7 +20,7 @@
 
     `$ module restore`
 
-    `$ conda activate twitter_env`
+    `$ source activate twitter_env`
 
 6. Deactivate the environment with:
 
