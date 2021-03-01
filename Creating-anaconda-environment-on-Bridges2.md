@@ -12,11 +12,13 @@
 
     `$ ln -s /ocean/projects/sbe180010p/your_username/conda ~/.conda`
 
-4. Set the anaconda module to be loaded by default when logging in:
+4. Add the anaconda module to your list of default modules:
 
     `$ module save`
 
 5. Setup complete. Use the environment by activating with:
+
+    `$ module restore`
 
     `$ conda activate twitter_env`
 
