@@ -1,10 +1,10 @@
-1. In Bridges shell, load AI module and clone environment. 
+1. In Bridges2 shell, load AI module and clone environment:
 
     `$ module load AI/anaconda3-tf2.2020.11`
 
     `$ conda create --name twitter_env --clone $AI_ENV`
 
-2. Link conda directory to /ocean so as not to run out of space. (Make sure you're in the /ocean/projects/sbe180010p/ group)
+2. Link conda directory to /ocean so as not to run out of space (Make sure you're in the /ocean/projects/sbe180010p/ group):
 
     `$ cp -r ~/.conda /ocean/projects/sbe180010p/your_username/conda`
 
