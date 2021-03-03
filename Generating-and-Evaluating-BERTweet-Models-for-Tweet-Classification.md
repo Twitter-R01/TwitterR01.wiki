@@ -8,7 +8,7 @@
 
     `$ module load anaconda3`
 
-    `$ conda env create -f bertweet.yml`
+    `$ conda env create -f /jet/home/your_username/TwitterR01/bertweet.yml`
 
 4. Now, whenever you would like to activate the bertweet environment:
 
