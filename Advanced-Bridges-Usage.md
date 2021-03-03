@@ -16,7 +16,7 @@
 
     `$ ln -s /ocean/projects/sbe180010p/your_username/conda ~/.conda`
 
-4. Add the anaconda module to your list of default modules:
+4. Add the AI anaconda module to your list of default modules:
 
     `$ module save`
 
