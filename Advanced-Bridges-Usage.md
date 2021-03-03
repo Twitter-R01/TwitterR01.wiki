@@ -2,7 +2,9 @@
 
 1. In Bridges2 shell, load AI module and clone environment:
 
-    `$ module load AI/anaconda3-tf2.2020.11`
+    `$ cd ~`
+
+    `$ module load AI/anaconda3-tf2.2020.11` or `$ module load AI`
 
     `$ conda create --name twitter_env --clone $AI_ENV`
 
