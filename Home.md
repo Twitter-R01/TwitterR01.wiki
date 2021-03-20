@@ -12,7 +12,7 @@ Alycia Carey (ancarey@uark.edu)
 -----
 
 ### Chapters:
-#### [01: Getting started with PSC Bridges](https://github.com/Twitter-R01/TwitterR01/wiki/01:-Getting-started-with-PSC-Bridges-2)
+#### [01: Getting started with PSC Bridges-2](https://github.com/Twitter-R01/TwitterR01/wiki/01:-Getting-started-with-PSC-Bridges-2)
 Supercomputing resources are provided by the Pittsburgh Supercomputing Center (PSC) "Bridges" platform. This chapter provides an overview of how to access and set up a workspace on PSC Bridges.
 
 #### [02: Running jobs on Bridges](https://github.com/CRMTH/UArk/wiki/02:-Running-jobs-on-Bridges)
